@@ -1,0 +1,9 @@
+{
+  "servers": [
+    {
+      "name": "我的Anisette",
+      "address":"http://0.0.0.0:6969/"
+      
+    }
+  ]
+}
