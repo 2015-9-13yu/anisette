@@ -1,0 +1,24 @@
+{
+  "servers": [
+    {
+      "name": "jkcoxson",
+      "address": "https://mac-ani.jkcoxson.com"
+    },
+    {
+      "name": "ayaka",
+      "address": "https://anisette.ayaka.one/v3"
+    },
+    {
+      "name": "npeg",
+      "address": "https://ani.npeg.us"
+    },
+    {
+      "name": "uwucloud",
+      "address": "https://ani.uwucloud.fun"
+    },
+    {
+      "name": "lillq",
+      "address": "https://anisette.lillq.me"
+    }
+  ]
+}
